@@ -24,4 +24,4 @@
 
 #### 🧠 Problem Solving
 
-[![solved.ac tier](http://mazassumnida.wtf/api/v2/generate_badge?boj=julyy)](https://solved.ac/julyy)
+[![solved.ac tier](http://mazassumnida.wtf/api/v2/generate_badge?boj=zzayng)](https://solved.ac/zzayng)
